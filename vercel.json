@@ -1,5 +1,5 @@
 {
-  "framework": "tanstack-start",
-  "outputDirectory": null,
-  "installCommand": "npm install --omit=dev --no-audit --no-fund"
+  framework: tanstack-start,
+  outputDirectory: null,
+  installCommand: npm install --omit=dev --no-audit --no-fund
 }
